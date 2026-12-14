@@ -23,6 +23,9 @@ export const metadata: Metadata = {
   },
   description:
     "Discover useful Android apps, step-by-step guides, security tips, and official Play Store links on APKNU.COM.",
+  other: {
+    "google-adsense-account": "ca-pub-5866030561833280",
+  },
   openGraph: {
     type: "website",
     siteName: "APKNU.COM",
