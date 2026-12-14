@@ -53,6 +53,18 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-XHM82YRQLS"
+          strategy="afterInteractive"
+        />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-XHM82YRQLS');
+          `}
+        </Script>
+        <Script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5866030561833280"
           crossOrigin="anonymous"
